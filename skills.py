@@ -1,0 +1,1 @@
+print(" My skills are good in excel,automation,typing,teaching,powerpoint,presentation")
